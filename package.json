@@ -1,0 +1,12 @@
+{
+  "name": "scaling-robot-sample",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --outfile=dist/bundle.js --minify",
+    "build:debug": "esbuild src/index.js --bundle --outfile=dist/bundle.js --sourcemap"
+  },
+  "devDependencies": {
+    "esbuild": "^0.19.0"
+  }
+}
